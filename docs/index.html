@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1224">
+  <meta name="description" content="Halaman web sederhana Salman, dibuat sebagai latihan GitHub Pages.">
+  <title>Halo, saya Salman — Website Pertama</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0c1224;
+      --panel: rgba(21, 31, 55, .78);
+      --line: rgba(173, 190, 224, .16);
+      --text: #f2f5ff;
+      --muted: #a9b5d0;
+      --accent: #9cafff;
+      --mint: #8ce5d0;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 82% 8%, rgba(92, 104, 208, .28), transparent 35rem),
+        radial-gradient(ellipse at 8% 54%, rgba(55, 174, 158, .12), transparent 30rem),
+        var(--bg);
+      color: var(--text);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; }
+    .wrap { width: min(100% - 2rem, 1020px); margin: auto; }
+    header { padding: 1.25rem 0; }
+    nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+    .brand { font-weight: 750; letter-spacing: .02em; }
+    nav ul { display: flex; flex-wrap: wrap; gap: 1.25rem; padding: 0; margin: 0; list-style: none; }
+    nav a { color: var(--muted); text-decoration: none; font-size: .94rem; }
+    nav a:hover, nav a:focus-visible { color: var(--text); }
+    main { padding: 4.5rem 0 5rem; }
+    .hero { max-width: 760px; padding: 3.3rem 0 4rem; }
+    .eyebrow { color: var(--mint); font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: .78rem; }
+    h1 { margin: .8rem 0 1rem; font-size: clamp(2.7rem, 7vw, 5.6rem); line-height: 1.04; letter-spacing: -.055em; }
+    h1 span { color: var(--accent); }
+    .lead { max-width: 620px; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.22rem); }
+    .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.7rem; }
+    .button { display: inline-block; padding: .75rem 1.05rem; border-radius: 999px; text-decoration: none; font-weight: 700; }
+    .primary { color: #10172b; background: linear-gradient(135deg, var(--mint), var(--accent)); }
+    .secondary { border: 1px solid var(--line); color: var(--text); }
+    section { margin-top: 2rem; }
+    h2 { margin: 0 0 1rem; font-size: 1.8rem; letter-spacing: -.025em; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .card { padding: 1.35rem; border: 1px solid var(--line); border-radius: 1.1rem; background: var(--panel); }
+    .card small { color: var(--mint); font-weight: 700; }
+    .card h3 { margin: .55rem 0 .4rem; font-size: 1.1rem; }
+    .card p, .about p { margin: 0; color: var(--muted); }
+    .about { display: grid; grid-template-columns: .75fr 1.25fr; gap: 2rem; align-items: start; padding: 1.5rem 0; }
+    .note { padding: 1.1rem 1.25rem; border-left: 3px solid var(--mint); color: var(--muted); background: rgba(140, 229, 208, .06); border-radius: 0 .8rem .8rem 0; }
+    footer { padding: 1.5rem 0 2.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }
+    @media (max-width: 700px) {
+      main { padding-top: 2rem; }
+      .hero { padding: 2.4rem 0 2rem; }
+      .grid, .about { grid-template-columns: 1fr; }
+      nav { align-items: flex-start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <nav aria-label="Navigasi utama">
+      <a class="brand" href="#beranda" aria-label="Kembali ke beranda">Salman<span aria-hidden="true">.</span></a>
+      <ul>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#belajar">Yang dipelajari</a></li>
+        <li><a href="#kontak">GitHub</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="wrap" id="beranda">
+    <section class="hero" aria-labelledby="judul">
+      <p class="eyebrow">Website pertama · GitHub Pages</p>
+      <h1 id="judul">Halo, saya <span>Salman.</span></h1>
+      <p class="lead">Ini halaman sederhana yang saya buat untuk belajar menyusun konten web, memberi gaya dengan CSS, dan menerbitkannya lewat GitHub Pages.</p>
+      <div class="actions">
+        <a class="button primary" href="#belajar">Lihat yang dipelajari</a>
+        <a class="button secondary" href="https://github.com/salmanmhrram/endap.js">Buka repositori</a>
+      </div>
+    </section>
+    <section id="tentang" class="about" aria-labelledby="judul-tentang">
+      <h2 id="judul-tentang">Tentang halaman ini</h2>
+      <div>
+        <p>Halaman ini dibuat dengan HTML dan CSS biasa. Tata letaknya menyesuaikan ukuran layar, memakai struktur yang mudah dibaca, dan tidak memerlukan pustaka tambahan.</p>
+        <p class="note" style="margin-top: 1rem;">Tujuan latihan: mengenal file halaman utama, mengatur tampilannya, lalu menerbitkannya sebagai situs statis.</p>
+      </div>
+    </section>
+    <section id="belajar" aria-labelledby="judul-belajar">
+      <h2 id="judul-belajar">Yang sedang dipelajari</h2>
+      <div class="grid">
+        <article class="card">
+          <small>01 · Struktur</small>
+          <h3>HTML</h3>
+          <p>Menyusun judul, paragraf, tautan, dan bagian halaman dengan elemen semantik.</p>
+        </article>
+        <article class="card">
+          <small>02 · Tampilan</small>
+          <h3>CSS</h3>
+          <p>Mengatur warna, jarak, kartu, dan tata letak yang nyaman di ponsel maupun komputer.</p>
+        </article>
+        <article class="card">
+          <small>03 · Penerbitan</small>
+          <h3>GitHub Pages</h3>
+          <p>Menggunakan repositori sebagai sumber untuk menerbitkan situs statis di web.</p>
+        </article>
+      </div>
+    </section>
+    <section id="kontak" aria-labelledby="judul-github" style="margin-top: 3rem;">
+      <h2 id="judul-github">Temukan proyek</h2>
+      <p class="lead">Kode halaman ini tersimpan di repositori GitHub saya.</p>
+      <a class="button primary" href="https://github.com/salmanmhrram/endap.js">salmanmhrram/endap.js ↗</a>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Dibuat sebagai latihan GitHub Pages · 2026</div>
+  </footer>
+</body>
+</html>
